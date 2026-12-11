@@ -114,6 +114,19 @@ h2{font:700 23px/1.2 Georgia,"Times New Roman",serif}
     <div class="foot"><ul class="tags"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>RBAC</li><li>OTP</li></ul><div class="links"><a class="btn primary" href="https://dmq.schedulers.trade/">Open live site</a><a class="btn" href="https://dmq.schedulers.trade/DMQ-Use-Cases.drawio.html">Use cases</a><a class="btn" href="https://dmq.schedulers.trade/dmq-database-schema.drawio.html">Database schema</a></div></div>
   </div>
 </article>
+<article class="row">
+  <div class="stat"><i>No. 06</i><b>13</b><span>automated tests, run in CI on every push</span></div>
+  <div class="main">
+    <div class="top"><h2>Money Transfers Service</h2><span class="track">Software Engineering · Live</span></div>
+    <p class="hl">Backend API that lets customers send USD to saved recipients, with fee calculation and validation rules, running in Docker.</p>
+    <div class="par">
+      <div><h3>Problem</h3><p>Customers send USD to saved recipients. Each transfer must be between USD 10 and USD 1,000, carry a 3% fee (minimum USD 2.00) and only go to a recipient the customer owns.</p></div>
+      <div><h3>Approach</h3><p>Spring Boot REST API and PostgreSQL, each in its own Docker container, started together with Docker Compose. Reporting queries in SQL against the database container.</p></div>
+      <div class="res"><h3>Result</h3><p>Deployed live on a custom domain. Unit tests for the fee rules and API tests on an in-memory H2 database, run automatically by GitHub Actions on every push.</p></div>
+    </div>
+    <div class="foot"><ul class="tags"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Docker</li><li>GitHub Actions</li></ul><div class="links"><a class="btn primary" href="https://transfers.schedulers.trade/">Open live demo</a></div></div>
+  </div>
+</article>
 </main>
 </body>
 </html>
